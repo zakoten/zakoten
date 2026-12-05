@@ -25,26 +25,28 @@ I'm a **developer and product designer** with 4 years of experience designing pr
 - 🏛️ **Recognition:** collaborative piece at the **Venice Biennale 2025**
 - 📍 Rome, Italy (CET). Open to **full-remote** roles.
 
-### 🛠️ Things I've built
+### 🛠️ Things I've built (that I can actually show 😒)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/zakoten/the-black-cat"><img src="https://giancarlodematteis.com/assets/blackcat/17-together-gad-violet.png" alt="The Black Cat screen" width="100%"></a>
+      <a href="https://github.com/zakoten/the-black-cat"><img src="assets/card-blackcat.png" alt="The Black Cat: one character alone, then both together" width="100%"></a>
       <h4><a href="https://github.com/zakoten/the-black-cat">The Black Cat 🐈‍⬛</a></h4>
-      A pixel-art Tamagotchi for two, on twin ESP32 devices. Each person's character lives on what its owner does during the day. Close by, the two characters show up together. Apart, they can send each other small gestures.<br><br>
+      A pixel-art Tamagotchi for two, on twin ESP32 devices. Each character lives on what its owner does during the day. Close by, they show up together. Apart, they send each other small gestures.<br><br>
       <code>ESP32-S3</code> <code>C++ / LVGL</code> <code>MQTT over TLS</code> <code>ESP-NOW</code> <code>OTA</code><br><br>
       <a href="https://giancarlodematteis.com/the-black-cat/">Case study →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/zakoten/deskdex"><img src="https://giancarlodematteis.com/assets/deskdex-main.jpg" alt="DeskDex dashboard" width="100%"></a>
+      <a href="https://github.com/zakoten/deskdex"><img src="assets/card-deskdex.png" alt="DeskDex dashboard" width="100%"></a>
       <h4><a href="https://github.com/zakoten/deskdex">DeskDex 📟</a></h4>
-      An old Galaxy S8 turned into a desk dashboard. Every goal you finish feeds a pixel-art companion.<br><br>
-      <code>Dashboard</code> <code>Gamification</code> <code>Pixel art</code><br><br>
-      <b>Also:</b> <a href="https://giancarlodematteis.com/rapid-prototype/">Operators Academy</a>, a working prototype designed and built in under 6 hours, and two game jams: <a href="https://crowleyy98.itch.io/il-condominio">Il Condominio</a> and <a href="https://mvrek.itch.io/hold-my-hand-if-i-get-scared">Hold My Hand If I Get Scared</a>.
+      An old Galaxy S8 turned into a desk dashboard: clock, weather, focus timer and daily goals. Every goal you finish feeds a pixel-art companion that grows and evolves.<br><br>
+      <code>Web app</code> <code>Gamification</code> <code>Pixel art</code> <code>Android</code><br><br>
+      <a href="https://github.com/zakoten/deskdex">Code →</a>
     </td>
   </tr>
 </table>
+
+**Also:** [Operators Academy](https://giancarlodematteis.com/rapid-prototype/), a working prototype designed and built in under 6 hours, and two game jams: [Il Condominio](https://crowleyy98.itch.io/il-condominio) (satirical 2D RPG built in a week) and [Hold My Hand If I Get Scared](https://mvrek.itch.io/hold-my-hand-if-i-get-scared) (MelonJam 6).
 
 ### 🧰 Toolbox
 
