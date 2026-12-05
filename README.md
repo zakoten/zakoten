@@ -19,26 +19,26 @@
 
 I'm a **developer and product designer** with 4 years of experience designing products around **motivation, engagement and gamification**. I take products from research and information architecture to flows, UI and design systems, and then I write the code myself.
 
-- 🎮 **Now:** UI/UX & Gamification Designer at **ELIS Innovation Hub**. I designed the gamification system for **OneSquare**, which is live for 300+ companies.
-- 🎓 **Studying:** BSc in Computer Engineering & AI
-- 📄 **Research:** 3 peer-reviewed papers on gamification and AI
-- 🏛️ **Recognition:** collaborative piece at the **Venice Biennale 2025**
-- 📍 Rome, Italy (CET). Open to **full-remote** roles.
+- **Now:** UI/UX & Gamification Designer at **ELIS Innovation Hub**. I designed the gamification system for **OneSquare**, which is live for 300+ companies.
+- **Studying:** BSc in Computer Engineering & AI
+- **Research:** 3 peer-reviewed papers on gamification and AI
+- **Recognition:** collaborative piece at the **Venice Biennale 2025**
+- **Based in:** Rome, Italy (CET). Open to **full-remote** roles.
 
-### 🛠️ Things I've built (that I can actually show 😒)
+### 🛠️ Things I've built (that I can actually show)
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/zakoten/the-black-cat"><img src="assets/card-blackcat.png" alt="The Black Cat: one character alone, then both together" width="100%"></a>
-      <h4><a href="https://github.com/zakoten/the-black-cat">The Black Cat 🐈‍⬛</a></h4>
+      <h4><a href="https://github.com/zakoten/the-black-cat">The Black Cat</a></h4>
       A pixel-art Tamagotchi for two, on twin ESP32 devices. Each character lives on what its owner does during the day. Close by, they show up together. Apart, they send each other small gestures.<br><br>
       <code>ESP32-S3</code> <code>C++ / LVGL</code> <code>MQTT over TLS</code> <code>ESP-NOW</code> <code>OTA</code><br><br>
       <a href="https://giancarlodematteis.com/the-black-cat/">Case study →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zakoten/deskdex"><img src="assets/card-deskdex.png" alt="DeskDex dashboard" width="100%"></a>
-      <h4><a href="https://github.com/zakoten/deskdex">DeskDex 📟</a></h4>
+      <h4><a href="https://github.com/zakoten/deskdex">DeskDex</a></h4>
       An old Galaxy S8 turned into a desk dashboard: clock, weather, focus timer and daily goals. Every goal you finish feeds a pixel-art companion that grows and evolves.<br><br>
       <code>Web app</code> <code>Gamification</code> <code>Pixel art</code> <code>Android</code><br><br>
       <a href="https://github.com/zakoten/deskdex">Code →</a>
