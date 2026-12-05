@@ -23,7 +23,7 @@ I'm a **developer and product designer** with 4 years of experience designing pr
 - **Studying:** BSc in Computer Engineering & AI
 - **Research:** 3 peer-reviewed papers on gamification and AI
 - **Recognition:** collaborative piece at the **Venice Biennale 2025**
-- **Based in:** Rome, Italy (CET). Open to **full-remote** roles.
+- **Based in:** Rome, Italy (CET). Open to **full-remote** roles and **freelance commissions**.
 
 ### 🛠️ Things I've built (that I can actually show)
 
